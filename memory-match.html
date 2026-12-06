@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Match</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header id="top">
+      <div class="container">
+        <nav class="navbar">
+          <a href="index.html" class="logo">Summer Burbo</a>
+          <ul class="nav-links">
+            <li><a href="about.html" class="nav-btn">About</a></li>
+            <li><a href="projects.html" class="nav-btn">Projects</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section id="about" class="about">
+      <div class="container">
+        <div class="post">
+          <h2>Memory Match</h2>
+          <div class="divider-align">
+            <img
+              src="images/divider-2.webp"
+              class="divider"
+              alt="Dark blue star and circle divider between content"
+            />
+          </div>
+          <br /><br />
+          <p>
+            Memory Match is a card matching game built with HTML, CSS, and
+            JavaScript. Flip two cards at a time to find all eight pairs. The
+            board is shuffled every game, and a move counter and timer track how
+            quickly you finish.
+          </p>
+
+          <p>
+            I built this project to practice game logic: keeping track of what's
+            flipped, checking for matches, and controlling when the player can
+            click. See it in action below:
+          </p>
+
+          <h3>TRY IT OUT</h3>
+          <iframe
+            id="game-frame"
+            height="700"
+            style="width: 100%; border-radius: 12px"
+            scrolling="no"
+            title="Memory Match - Burbo"
+            src="https://sburbo42.github.io/memory-match/"
+            frameborder="no"
+          >
+          </iframe>
+          <p>
+            Open the live site
+            <a
+              href="https://sburbo42.github.io/memory-match/"
+              target="_blank"
+              rel="noopener"
+              >here</a
+            >, or view the code on
+            <a
+              href="https://github.com/sburbo42/memory-match"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >.
+          </p>
+
+          <h3>BUILT WITH</h3>
+          <p>
+            HTML, CSS (Grid, transitions), and JavaScript (event delegation,
+            setTimeout, setInterval)
+          </p>
+
+          <h3>WHAT I LEARNED</h3>
+          <ul>
+            <li>
+              Writing guard clauses to stop a function early when a click
+              shouldn't count.
+            </li>
+            <li>
+              Building a grid layout with CSS Grid and adding animation with
+              transitions.
+            </li>
+            <li>
+              How the Fisher-Yates shuffle works and why it shuffles fairly.
+            </li>
+          </ul>
+
+          <br /><br />
+
+          <section class="quote">
+            <p>The true art of memory is the art of attention.</p>
+            <p class="quote-author">Samuel Johnson</p>
+          </section>
+        </div>
+      </div>
+    </section>
+    <footer id="contact" class="footer">
+      <div class="container">
+        <img
+          src="images/divider.png"
+          class="divider"
+          alt="Blue to purple squiggle with multicolored stars divider between content"
+        />
+        <div class="social-links">
+          <a href="https://github.com/sburbo42">GitHub</a>
+          <a href="https://www.linkedin.com/in/sburbo">LinkedIn</a>
+          <a href="https://codepen.io/Summer-Burbo">CodePen</a>
+          <h5>Summer Burbo, December 2026</h5>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const frame = document.getElementById("game-frame");
+
+      frame.addEventListener("load", () => {
+        const gamePage = frame.contentDocument.body;
+
+        const resize = () => {
+          frame.style.height = gamePage.scrollHeight + "px";
+        };
+
+        resize();
+        new ResizeObserver(resize).observe(gamePage);
+      });
+    </script>
+  </body>
+</html>
