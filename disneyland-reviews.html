@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Disneyland Guest Reviews Analysis</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header id="top">
+      <div class="container">
+        <nav class="navbar">
+          <a href="index.html" class="logo">Seraphim Burbo</a>
+          <ul class="nav-links">
+            <li><a href="about.html" class="nav-btn">About</a></li>
+            <li><a href="projects.html" class="nav-btn">Projects</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section id="about" class="about">
+      <div class="container">
+        <div class="post">
+          <h2>Disneyland Guest Reviews Analysis</h2>
+          <div class="divider-align">
+            <img
+              src="images/divider-2.webp"
+              class="divider"
+              alt="Dark blue star and circle divider between content"
+            />
+          </div>
+          <br /><br />
+          <p>
+            What makes a theme park visit go wrong? I analyzed about 42,000
+            guest reviews of Disneyland California, Paris, and Hong Kong with
+            Python to find out how ratings compare across parks, how they change
+            through the year, and what unhappy guests talk about most.
+          </p>
+
+          <p>
+            View the full analysis, with all of the code, on
+            <a
+              href="https://github.com/sburbo42/disneyland-reviews-analysis/blob/main/analysis.ipynb"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >.
+          </p>
+
+          <h3>RATINGS BY PARK</h3>
+          <img
+            src="images/ratings-by-park.png"
+            alt="Bar chart of average guest rating by park"
+            style="width: 100%; background-color: white; border-radius: 12px"
+          />
+          <p>
+            Disneyland California rates highest at 4.41 stars, followed by Hong
+            Kong at 4.20 and Paris at 3.96.
+          </p>
+
+          <h3>RATINGS THROUGH THE YEAR</h3>
+          <img
+            src="images/ratings-by-month.png"
+            alt="Line chart of average guest rating by month for each park"
+            style="width: 100%; background-color: white; border-radius: 12px"
+          />
+          <p>
+            California's ratings peak in the summer, while Hong Kong and Paris
+            both see their lowest ratings in August.
+          </p>
+
+          <h3>WHAT SEPARATES UNHAPPY GUESTS</h3>
+          <img
+            src="images/topics-comparison.png"
+            alt="Bar chart comparing how often topics appear in low and high rated reviews"
+            style="width: 100%; background-color: white; border-radius: 12px"
+          />
+          <p>
+            Waiting is the most common topic in low-rated reviews, but it also
+            appears in nearly a quarter of high-rated ones. The bigger
+            differences are in service: low-rated reviews were about 8 times
+            more likely to mention "rude" and about 3 times more likely to
+            mention "closed." Long lines are part of nearly every visit, but
+            rude interactions and closed attractions are much more strongly tied
+            to a bad experience.
+          </p>
+
+          <h3>BUILT WITH</h3>
+          <p>Python, pandas, matplotlib, and Jupyter</p>
+
+          <h3>WHAT I'D EXPLORE NEXT</h3>
+          <ul>
+            <li>
+              Read a sample of reviews to confirm how each topic word is used.
+            </li>
+            <li>
+              Compare topics by park, such as how often "queue" and "wait"
+              appear at each location.
+            </li>
+            <li>
+              Add attendance data to test whether crowds explain the August dip.
+            </li>
+          </ul>
+
+          <br /><br />
+
+          <section class="quote">
+            <p>
+              You can design and create, and build the most wonderful place in
+              the world. But it takes people to make the dream a reality.
+            </p>
+            <p class="quote-author">Walt Disney</p>
+          </section>
+        </div>
+      </div>
+    </section>
+    <footer id="contact" class="footer">
+      <div class="container">
+        <img
+          src="images/divider.png"
+          class="divider"
+          alt="Blue to purple squiggle with multicolored stars divider between content"
+        />
+        <div class="social-links">
+          <a href="https://github.com/sburbo42">GitHub</a>
+          <a href="https://www.linkedin.com/in/sburbo">LinkedIn</a>
+          <a href="https://codepen.io/Summer-Burbo">CodePen</a>
+          <h5>Seraphim Burbo, December 2026</h5>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
