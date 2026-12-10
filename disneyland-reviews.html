@@ -47,46 +47,39 @@
             >.
           </p>
 
-          <h3>RATINGS BY PARK</h3>
-          <img
-            src="images/ratings-by-park.png"
-            alt="Bar chart of average guest rating by park"
-            style="width: 100%; background-color: white; border-radius: 12px"
-          />
+          <h3>EXPLORE THE DATA</h3>
+          <iframe
+            id="game-frame"
+            height="700"
+            style="width: 100%; border-radius: 12px"
+            scrolling="no"
+            title="Disneyland Guest Reviews Dashboard - Burbo"
+            src="https://sburbo42.github.io/disneyland-reviews-dashboard/"
+            frameborder="no"
+          >
+          </iframe>
           <p>
-            Disneyland California rates highest at 4.41 stars, followed by Hong
-            Kong at 4.20 and Paris at 3.96.
-          </p>
-
-          <h3>RATINGS THROUGH THE YEAR</h3>
-          <img
-            src="images/ratings-by-month.png"
-            alt="Line chart of average guest rating by month for each park"
-            style="width: 100%; background-color: white; border-radius: 12px"
-          />
-          <p>
-            California's ratings peak in the summer, while Hong Kong and Paris
-            both see their lowest ratings in August.
-          </p>
-
-          <h3>WHAT SEPARATES UNHAPPY GUESTS</h3>
-          <img
-            src="images/topics-comparison.png"
-            alt="Bar chart comparing how often topics appear in low and high rated reviews"
-            style="width: 100%; background-color: white; border-radius: 12px"
-          />
-          <p>
-            Waiting is the most common topic in low-rated reviews, but it also
-            appears in nearly a quarter of high-rated ones. The bigger
-            differences are in service: low-rated reviews were about 8 times
-            more likely to mention "rude" and about 3 times more likely to
-            mention "closed." Long lines are part of nearly every visit, but
-            rude interactions and closed attractions are much more strongly tied
-            to a bad experience.
+            Hover over any chart for exact values, or click a park in the
+            monthly chart's legend to show or hide it. Open the dashboard
+            <a
+              href="https://sburbo42.github.io/disneyland-reviews-dashboard/"
+              target="_blank"
+              rel="noopener"
+              >here</a
+            >, or view its code on
+            <a
+              href="https://github.com/sburbo42/disneyland-reviews-dashboard"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >.
           </p>
 
           <h3>BUILT WITH</h3>
-          <p>Python, pandas, matplotlib, and Jupyter</p>
+          <p>
+            Python, pandas, matplotlib, and Jupyter for the analysis, and
+            HTML, CSS, JavaScript, and Chart.js for the interactive dashboard
+          </p>
 
           <h3>WHAT I'D EXPLORE NEXT</h3>
           <ul>
@@ -129,5 +122,19 @@
         </div>
       </div>
     </footer>
+    <script>
+      const frame = document.getElementById("game-frame");
+
+      frame.addEventListener("load", () => {
+        const gamePage = frame.contentDocument.body;
+
+        const resize = () => {
+          frame.style.height = gamePage.scrollHeight + "px";
+        };
+
+        resize();
+        new ResizeObserver(resize).observe(gamePage);
+      });
+    </script>
   </body>
 </html>
