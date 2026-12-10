@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lumina Park Wait Times</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header id="top">
+      <div class="container">
+        <nav class="navbar">
+          <a href="index.html" class="logo">Seraphim Burbo</a>
+          <ul class="nav-links">
+            <li><a href="about.html" class="nav-btn">About</a></li>
+            <li><a href="projects.html" class="nav-btn">Projects</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <section id="about" class="about">
+      <div class="container">
+        <div class="post">
+          <h2>Lumina Park Wait Times</h2>
+          <div class="divider-align">
+            <img
+              src="images/divider-2.webp"
+              class="divider"
+              alt="Dark blue star and circle divider between content"
+            />
+          </div>
+          <br /><br />
+          <p>
+            Lumina Park Wait Times is an interactive wait-time board for a
+            fictional theme park, built with HTML, CSS, and JavaScript. Visitors
+            can filter rides by land, sort by wait time, and build a plan for
+            their day with a running total of time spent in line.
+          </p>
+
+          <p>
+            I built this project to practice working with data: loading it from
+            a JSON file, filtering and sorting it, and keeping the page in sync
+            as the user makes changes. Their plan is saved in the browser, so
+            it's still there after a refresh. See it in action below:
+          </p>
+
+          <h3>TRY IT OUT</h3>
+          <iframe
+            id="game-frame"
+            height="700"
+            style="width: 100%; border-radius: 12px"
+            scrolling="no"
+            title="Lumina Park Wait Times - Burbo"
+            src="https://sburbo42.github.io/theme-park-wait-times/"
+            frameborder="no"
+          >
+          </iframe>
+          <p>
+            Open the live site
+            <a
+              href="https://sburbo42.github.io/theme-park-wait-times/"
+              target="_blank"
+              rel="noopener"
+              >here</a
+            >, or view the code on
+            <a
+              href="https://github.com/sburbo42/theme-park-wait-times"
+              target="_blank"
+              rel="noopener"
+              >GitHub</a
+            >.
+          </p>
+
+          <h3>BUILT WITH</h3>
+          <p>
+            HTML, CSS (Grid, Flexbox, custom properties, transitions), and
+            JavaScript (fetch, array methods, event delegation, localStorage)
+          </p>
+
+          <h3>WHAT I LEARNED</h3>
+          <ul>
+            <li>
+              Loading data from a JSON file with fetch and rendering it with map
+              and template literals.
+            </li>
+            <li>
+              Using filter, find, sort, and reduce to work with arrays of
+              objects.
+            </li>
+            <li>
+              Keeping filtering and sorting in sync by storing the current state
+              and using one function to update the page.
+            </li>
+            <li>
+              Saving and loading data with localStorage, JSON.stringify, and
+              JSON.parse.
+            </li>
+          </ul>
+
+          <br /><br />
+
+          <section class="quote">
+            <p>
+              There are two ways of spreading light: to be the candle, or the
+              mirror that reflects it.
+            </p>
+            <p class="quote-author">Edith Wharton</p>
+          </section>
+        </div>
+      </div>
+    </section>
+    <footer id="contact" class="footer">
+      <div class="container">
+        <img
+          src="images/divider.png"
+          class="divider"
+          alt="Blue to purple squiggle with multicolored stars divider between content"
+        />
+        <div class="social-links">
+          <a href="https://github.com/sburbo42">GitHub</a>
+          <a href="https://www.linkedin.com/in/sburbo">LinkedIn</a>
+          <a href="https://codepen.io/Summer-Burbo">CodePen</a>
+          <h5>Seraphim Burbo, December 2026</h5>
+        </div>
+      </div>
+    </footer>
+    <script>
+      const frame = document.getElementById("game-frame");
+
+      frame.addEventListener("load", () => {
+        const gamePage = frame.contentDocument.body;
+
+        const resize = () => {
+          frame.style.height = gamePage.scrollHeight + "px";
+        };
+
+        resize();
+        new ResizeObserver(resize).observe(gamePage);
+      });
+    </script>
+  </body>
+</html>
